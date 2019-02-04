@@ -1,0 +1,1 @@
+The config controls practically the entire datapack. To edit the config, create a new function file and add it the the function tag `#lobby:config`. Then, copy/paste the contents of the [default config](https://github.com/ImCoolYeah105/LobbyAPI/blob/master/data/lobby/functions/config/default.mcfunction) into your function.
