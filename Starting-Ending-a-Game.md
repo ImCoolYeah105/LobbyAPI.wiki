@@ -11,4 +11,4 @@ If there are enough players on the server, the intermission timer will begin cou
 When all players have left the game and are back in the lobby, the game will automatically end. Note that in a lot of games, at least 1 player is left standing, so this event is unlikely to occur automatically. Consider using a manual trigger.
 
 ## Manually Triggering Start/End Events
-These can be triggered with the function calls `/function lobby:game/start` and `/function lobby:game/end`.
+These can be triggered with the function calls `/function lobby:game/start` and `/function lobby:game/end`. If intermission is enabled, it is recommended to not manually start the game. On the flip side, manually ending the game is required for most minigames.
