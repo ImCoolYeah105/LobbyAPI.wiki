@@ -4,4 +4,4 @@ LobbyAPI is a system for quickly deploying a custom map/minigame lobby. First st
 
 Important Information:
 * Most API calls are done through function tags. Make sure you are familiar with how these work and how to implement them.
-* When targeting players in your map/game, only target players **not** in the lobby team. These players are not currently in the game.
+* When targeting players in your map/game, only target players **not** in the team `lobby`. These players are not currently in the game.
